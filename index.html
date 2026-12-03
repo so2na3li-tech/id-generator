@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesthetic ID Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1> ID Card Generator</h1>
+
+    <div class="form-box">
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="text" id="course" placeholder="Enter Course">
+        <input type="text" id="idnum" placeholder="Enter ID Number">
+<input type="text" id="college" placeholder="College Name">
+<input type="text" id="year" placeholder="Year">
+<input type="text" id="blood" placeholder="Blood Group">
+        <input type="file" id="photo">
+
+        <button onclick="generateCard()">Generate ID Card</button>
+    </div>
+<div class="id-card" id="card">
+
+    <div class="top">
+        <h3>ABC COLLEGE</h3>
+    </div>
+
+    <img id="preview" src="https://via.placeholder.com/120">
+
+    <h2 id="cardName">Your Name</h2>
+
+    <p><strong>Course:</strong> <span id="cardCourse">B.Tech</span></p>
+
+    <p><strong>ID:</strong> <span id="cardId">12345</span></p>
+
+    <p><strong>Year:</strong> <span id="cardYear">2nd Year</span></p>
+
+    <p><strong>Blood Group:</strong> <span id="cardBlood">O+</span></p>
+
+    <p><strong>College:</strong> <span id="cardCollege">ABC College</span></p>
+
+</div>
+    
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
